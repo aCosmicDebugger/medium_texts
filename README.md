@@ -13,6 +13,7 @@ This repository contains the code snippets and examples used in articles publish
    ├── A regressão linear e sua aplicação na medição da expansão cósmica.ipynb
    ├── HubbleDados.csv
    └── README.md
+   ```
 
 2. **[Using querySDSS to get SDSS data realease](https://medium.com/@acosmicdebugger/usando-querysdss-para-obter-dados-do-sloan-digital-sky-survey-e-classificar-os-objetos-através-00e716707324)**
     
@@ -25,6 +26,7 @@ specific SQL query to SDSS DR18 and returns a SQL table.
    Using querySDSS to get SDSS data realease/
    ├── AUsing querySDSS to get SDSS data realease.ipynb
    └── README.md
+   ```
 
 3. **[Inferência Bayesiana e técnicas de Sampling](https://medium.com/@acosmicdebugger/infer%C3%AAncia-bayesiana-e-t%C3%A9cnicas-de-sampling-b583005b9398)**
     
@@ -35,6 +37,7 @@ specific SQL query to SDSS DR18 and returns a SQL table.
    Inferência_bayesiana_e_Sampling/
    ├── Implementação_de_técnicas_numéricas_de_sampling.ipynb
    └── Accept-Reject_v2.gif
+   ```
 
 
 
@@ -42,6 +45,6 @@ specific SQL query to SDSS DR18 and returns a SQL table.
 
 Clone the repository to your local machine using the following command:
    ```bash
-      git clone https://github.com/your-username/medium-codes-repository.git
+      git clone https://github.com/aCosmicDebugger/medium_texts.git
    ```
    
